@@ -1,0 +1,95 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="50%" stop-color="#131B2E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;930;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;175;210" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Decorative Animated Audio/Video Waveform (Background) -->
+  <g transform="translate(880, 120)" opacity="0.45">
+    <rect x="0" y="30" width="8" height="40" rx="4" fill="#38BDF8">
+      <animate attributeName="height" values="40;75;40" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="30;12;30" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="18" y="15" width="8" height="70" rx="4" fill="#6366F1">
+      <animate attributeName="height" values="70;30;70" dur="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="15;35;15" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="36" y="25" width="8" height="50" rx="4" fill="#A855F7">
+      <animate attributeName="height" values="50;85;50" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="25;7;25" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="54" y="10" width="8" height="80" rx="4" fill="#38BDF8">
+      <animate attributeName="height" values="80;35;80" dur="1.3s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="10;32;10" dur="1.3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="72" y="28" width="8" height="44" rx="4" fill="#6366F1">
+      <animate attributeName="height" values="44;72;44" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="28;14;28" dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Foreground Text Container (Always on top, never occluded) -->
+  <g transform="translate(64, 72)">
+    <!-- Live/Rec Pill -->
+    <rect x="0" y="0" width="168" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <circle cx="18" cy="15" r="5" fill="#EF4444">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="20" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0" letter-spacing="0.8">AWESOME ECOSYSTEM</text>
+
+    <!-- Title -->
+    <text x="0" y="82" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">
+      Enterprise Video Messaging
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="122" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="17" font-weight="400" fill="#94A3B8">
+      Async Screen Recording • Enterprise Hosting • WebRTC • HLS/DASH • AI Avatars &amp; ASR
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 152)">
+      <rect x="0" y="0" width="142" height="30" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <text x="14" y="20" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#38BDF8">SaaS &amp; Pricing</text>
+
+      <rect x="156" y="0" width="174" height="30" rx="6" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.4"/>
+      <text x="170" y="20" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#818CF8">Open-Source Stack</text>
+
+      <rect x="344" y="0" width="160" height="30" rx="6" fill="#1E293B" stroke="#C084FC" stroke-opacity="0.4"/>
+      <text x="358" y="20" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#C084FC">AI &amp; Transcription</text>
+    </g>
+  </g>
+</svg>
