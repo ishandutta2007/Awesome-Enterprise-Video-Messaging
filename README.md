@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Paylocity Video](https://paylocity.com)**  
-
-  HRIS-integrated enterprise video messaging solution enabling executives, managers, and employees to record, share, and track leadership updates, onboarding walkthroughs, and peer recognition.
-
-
-
-- **[Loom (by Atlassian)](https://loom.com)**  
-
-  Industry-leading async video messaging platform allowing teams to record screen, camera, and audio with instant shareable links, AI chapters/summaries, filler-word removal, and Jira/Confluence embeds.
-
-
-
-- **[Vidyard](https://vidyard.com)**  
-
-  Enterprise video messaging and hosting platform tailored for sales, marketing, and internal communications featuring personalized video outreach, viewer engagement analytics, and CRM sync.
-
-
-
-- **[Vimeo Enterprise](https://vimeo.com)**  
-
-  All-in-one enterprise video hosting, live town-hall streaming, and interactive video hub offering SSO/SCIM security, AI-translated captions, chaptering, and granular viewer analytics.
-
-
-
-- **[Panopto](https://panopto.com)**  
-
-  Enterprise Video Management System (EVMS) specializing in searchable internal knowledge libraries, multi-stream lecture/training capture, automated ASR indexing, and LMS/SSO integration.
-
-
-
-- **[Wistia](https://wistia.com)**  
-
-  Business video hosting and marketing platform renowned for ad-free customizable players, interactive CTAs/forms, webinar hosting, and deep viewer heatmaps.
-
-
-
-- **[Brightcove](https://brightcove.com)**  
-
-  Enterprise-grade cloud video platform delivering global CDN streaming, DRM content protection, server-side ad insertion (SSAI), and live/VOD broadcast reliability.
-
-
-
-- **[Kaltura Video Platform](https://kaltura.com)**  
-
-  Comprehensive enterprise video cloud powering internal portals, live events, virtual classrooms, and media asset management with deep APIs and compliance controls.
-
-
-
-- **[Synthesia](https://synthesia.io)**  
-
-  AI video generation platform turning text scripts into studio-quality training, onboarding, and internal comms videos with lifelike AI avatars and 140+ voice languages.
-
-
-
-- **[HeyGen](https://heygen.com)**  
-
-  Generative AI video platform enabling enterprises to create personalized avatar videos, instant lip-synced multi-language video translations, and interactive streaming avatars.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Paylocity Video](https://paylocity.com)** | HRIS-integrated enterprise video messaging solution enabling executives, managers, and employees to record, share, and track leadership updates, onboarding walkthroughs, and peer recognition. | ~$5 PEPM (estimated core HCM; custom enterprise quote) | No free tier or self-serve free trial (custom sales demo only) |
+| **[Loom (by Atlassian)](https://loom.com)** | Industry-leading async video messaging platform allowing teams to record screen, camera, and audio with instant shareable links, AI chapters/summaries, filler-word removal, and Jira/Confluence embeds. | $15/user/month (billed annually) or $18/user/month (monthly) | Free forever Starter plan: 25 videos/person total, 5 min max recording, 720p max, no MP4 downloads |
+| **[Vidyard](https://vidyard.com)** | Enterprise video messaging and hosting platform tailored for sales, marketing, and internal communications featuring personalized video outreach, viewer engagement analytics, and CRM sync. | $59/seat/month (billed annually) or $89/seat/month (monthly) | Free forever plan: 5 recorded videos/month, 30 min max/video, 15 lifetime AI videos, 5 embeddable videos |
+| **[Vimeo Enterprise](https://vimeo.com)** | All-in-one enterprise video hosting, live town-hall streaming, and interactive video hub offering SSO/SCIM security, AI-translated captions, chaptering, and granular viewer analytics. | Studio from $400/month (billed annually); Enterprise custom quote | Free forever plan: 1 user, 3 GB managed storage, 1 TB/month bandwidth, unlimited public non-embedded videos, no live streaming |
+| **[Panopto](https://panopto.com)** | Enterprise Video Management System (EVMS) specializing in searchable internal knowledge libraries, multi-stream lecture/training capture, automated ASR indexing, and LMS/SSO integration. | ~$7,500/year (estimated starting enterprise contract) | No free tier or self-serve free trial (guided demo/POC via sales only) |
+| **[Wistia](https://wistia.com)** | Business video hosting and marketing platform renowned for ad-free customizable players, interactive CTAs/forms, webinar hosting, and deep viewer heatmaps. | $79/month (billed annually) for Business/Pro | Free forever plan: 1 user, 25 GB storage (~10 videos), 200 GB/month bandwidth |
+| **[Brightcove](https://brightcove.com)** | Enterprise-grade cloud video platform delivering global CDN streaming, DRM content protection, server-side ad insertion (SSAI), and live/VOD broadcast reliability. | ~$75,000/year (estimated starting enterprise contract) | No free tier or self-serve free trial (custom demo/POC via sales only) |
+| **[Kaltura Video Platform](https://kaltura.com)** | Comprehensive enterprise video cloud powering internal portals, live events, virtual classrooms, and media asset management with deep APIs and compliance controls. | $19/month (Virtual Classroom, annual) or $20/month base (Media Services API) | 14-day free trial for Virtual Classroom/Meetings (limited capacity); no permanent free tier |
+| **[Synthesia](https://synthesia.io)** | AI video generation platform turning text scripts into studio-quality training, onboarding, and internal comms videos with lifelike AI avatars and 140+ voice languages. | $14/month (billed annually) or $19/month (monthly) for Starter | Free forever Basic plan: 1 editor, 500 credits / 10 min Studio video/month, watermarked, no MP4 downloads |
+| **[HeyGen](https://heygen.com)** | Generative AI video platform enabling enterprises to create personalized avatar videos, instant lip-synced multi-language video translations, and interactive streaming avatars. | $24/month (billed annually) or $29/month (monthly) for Creator | Free forever plan: 3 videos/month, 1 min max/video, watermarked, 720p max |
 
 
 
