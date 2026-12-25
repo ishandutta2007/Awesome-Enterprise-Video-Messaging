@@ -61,90 +61,90 @@ The global **Enterprise Video Platform (EVP)** and **Enterprise Video Messaging*
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Immich (`immich-app/immich`)](https://github.com/immich-app/immich)** [![GitHub stars](https://img.shields.io/github/stars/immich-app/immich?style=social&color=white)](https://github.com/immich-app/immich/stargazers)  
+- **[Immich (`immich-app/immich`)](https://github.com/immich-app/immich)** [![GitHub_Stars](https://img.shields.io/github/stars/immich-app/immich?style=social&color=white)](https://github.com/immich-app/immich/stargazers)  
   High-performance self-hosted open-source media management platform featuring hardware-accelerated video transcoding, CLIP semantic search, shared albums, and mobile/web uploaders.
 
-- **[OpenAI Whisper (`openai/whisper`)](https://github.com/openai/whisper)** [![GitHub stars](https://img.shields.io/github/stars/openai/whisper?style=social&color=white)](https://github.com/openai/whisper/stargazers)  
+- **[OpenAI Whisper (`openai/whisper`)](https://github.com/openai/whisper)** [![GitHub_Stars](https://img.shields.io/github/stars/openai/whisper?style=social&color=white)](https://github.com/openai/whisper/stargazers)  
   State-of-the-art open-source Automatic Speech Recognition (ASR) model generating accurate, timestamped VTT/SRT captions and searchable video transcripts across 99 languages.
 
-- **[OBS Studio (`obsproject/obs-studio`)](https://github.com/obsproject/obs-studio)** [![GitHub stars](https://img.shields.io/github/stars/obsproject/obs-studio?style=social&color=white)](https://github.com/obsproject/obs-studio/stargazers)  
+- **[OBS Studio (`obsproject/obs-studio`)](https://github.com/obsproject/obs-studio)** [![GitHub_Stars](https://img.shields.io/github/stars/obsproject/obs-studio?style=social&color=white)](https://github.com/obsproject/obs-studio/stargazers)  
   Industry-standard open-source desktop software for multi-scene video recording and live RTMP/SRT/WebRTC broadcasting across Windows, macOS, and Linux.
 
-- **[FFmpeg (`FFmpeg/FFmpeg`)](https://github.com/FFmpeg/FFmpeg)** [![GitHub stars](https://img.shields.io/github/stars/FFmpeg/FFmpeg?style=social&color=white)](https://github.com/FFmpeg/FFmpeg/stargazers)  
+- **[FFmpeg (`FFmpeg/FFmpeg`)](https://github.com/FFmpeg/FFmpeg)** [![GitHub_Stars](https://img.shields.io/github/stars/FFmpeg/FFmpeg?style=social&color=white)](https://github.com/FFmpeg/FFmpeg/stargazers)  
   Foundational open-source multimedia framework handling video transcoding, HLS/DASH adaptive bitrate packaging, thumbnail sprite generation, noise suppression, and audio normalization.
 
-- **[MinIO (`minio/minio`)](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+- **[MinIO (`minio/minio`)](https://github.com/minio/minio)** [![GitHub_Stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance, Kubernetes-native open-source S3-compatible object storage serving as the scalable origin store for HLS video segments, recordings, and VTT subtitle tracks.
 
-- **[ShareX (`ShareX/ShareX`)](https://github.com/ShareX/ShareX)** [![GitHub stars](https://img.shields.io/github/stars/ShareX/ShareX?style=social&color=white)](https://github.com/ShareX/ShareX/stargazers)  
+- **[ShareX (`ShareX/ShareX`)](https://github.com/ShareX/ShareX)** [![GitHub_Stars](https://img.shields.io/github/stars/ShareX/ShareX?style=social&color=white)](https://github.com/ShareX/ShareX/stargazers)  
   Ultra-fast open-source screen capture, GIF/MP4 recording, annotation, and instant S3/custom-uploader sharing utility for Windows power users.
 
-- **[Video.js (`videojs/video.js`)](https://github.com/videojs/video.js)** [![GitHub stars](https://img.shields.io/github/stars/videojs/video.js?style=social&color=white)](https://github.com/videojs/video.js/stargazers)  
+- **[Video.js (`videojs/video.js`)](https://github.com/videojs/video.js)** [![GitHub_Stars](https://img.shields.io/github/stars/videojs/video.js?style=social&color=white)](https://github.com/videojs/video.js/stargazers)  
   Ubiquitous open-source HTML5 web video player supporting HLS/DASH adaptive streaming, VTT closed captions, playback speed controls, chapter markers, and custom enterprise branding.
 
-- **[Flameshot (`flameshot-org/flameshot`)](https://github.com/flameshot-org/flameshot)** [![GitHub stars](https://img.shields.io/github/stars/flameshot-org/flameshot?style=social&color=white)](https://github.com/flameshot-org/flameshot/stargazers)  
+- **[Flameshot (`flameshot-org/flameshot`)](https://github.com/flameshot-org/flameshot)** [![GitHub_Stars](https://img.shields.io/github/stars/flameshot-org/flameshot?style=social&color=white)](https://github.com/flameshot-org/flameshot/stargazers)  
   Powerful yet simple-to-use open-source screenshot and annotation software for Linux, macOS, and Windows.
 
-- **[Jitsi Meet (`jitsi/jitsi-meet`)](https://github.com/jitsi/jitsi-meet)** [![GitHub stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers)  
+- **[Jitsi Meet (`jitsi/jitsi-meet`)](https://github.com/jitsi/jitsi-meet)** [![GitHub_Stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers)  
   Battle-tested open-source WebRTC video conferencing and live screen-sharing suite supporting encrypted meetings, YouTube/RTMP live streaming, and self-hosted enterprise SSO.
 
-- **[Plyr (`sampotts/plyr`)](https://github.com/sampotts/plyr)** [![GitHub stars](https://img.shields.io/github/stars/sampotts/plyr?style=social&color=white)](https://github.com/sampotts/plyr/stargazers)  
+- **[Plyr (`sampotts/plyr`)](https://github.com/sampotts/plyr)** [![GitHub_Stars](https://img.shields.io/github/stars/sampotts/plyr?style=social&color=white)](https://github.com/sampotts/plyr/stargazers)  
   Simple, accessible, and customizable open-source HTML5, YouTube, and Vimeo media player with clean enterprise UI controls.
 
-- **[SRS (`ossrs/srs`)](https://github.com/ossrs/srs)** [![GitHub stars](https://img.shields.io/github/stars/ossrs/srs?style=social&color=white)](https://github.com/ossrs/srs/stargazers)  
+- **[SRS (`ossrs/srs`)](https://github.com/ossrs/srs)** [![GitHub_Stars](https://img.shields.io/github/stars/ossrs/srs?style=social&color=white)](https://github.com/ossrs/srs/stargazers)  
   Simple, high-efficiency real-time video server supporting RTMP, WebRTC, HLS, HTTP-FLV, SRT, and GB28181 for low-latency enterprise streaming.
 
-- **[Faster-Whisper (`SYSTRAN/faster-whisper`)](https://github.com/SYSTRAN/faster-whisper)** [![GitHub stars](https://img.shields.io/github/stars/SYSTRAN/faster-whisper?style=social&color=white)](https://github.com/SYSTRAN/faster-whisper/stargazers)  
+- **[Faster-Whisper (`SYSTRAN/faster-whisper`)](https://github.com/SYSTRAN/faster-whisper)** [![GitHub_Stars](https://img.shields.io/github/stars/SYSTRAN/faster-whisper?style=social&color=white)](https://github.com/SYSTRAN/faster-whisper/stargazers)  
   Reimplementation of OpenAI's Whisper model using CTranslate2, delivering up to 4x faster transcription with lower memory usage.
 
-- **[WhisperX (`m-bain/whisperX`)](https://github.com/m-bain/whisperX)** [![GitHub stars](https://img.shields.io/github/stars/m-bain/whisperX?style=social&color=white)](https://github.com/m-bain/whisperX/stargazers)  
+- **[WhisperX (`m-bain/whisperX`)](https://github.com/m-bain/whisperX)** [![GitHub_Stars](https://img.shields.io/github/stars/m-bain/whisperX?style=social&color=white)](https://github.com/m-bain/whisperX/stargazers)  
   Fast open-source speech transcription pipeline adding word-level timestamp alignment and speaker diarization (`pyannote`) so multi-speaker video messages show who spoke when.
 
-- **[Cap (`CapSoftware/Cap`)](https://github.com/CapSoftware/Cap)** [![GitHub stars](https://img.shields.io/github/stars/CapSoftware/Cap?style=social&color=white)](https://github.com/CapSoftware/Cap/stargazers)  
+- **[Cap (`CapSoftware/Cap`)](https://github.com/CapSoftware/Cap)** [![GitHub_Stars](https://img.shields.io/github/stars/CapSoftware/Cap?style=social&color=white)](https://github.com/CapSoftware/Cap/stargazers)  
   Flagship open-source Loom alternative built with Rust, Tauri, and TypeScript offering instant desktop screen + webcam recording, shareable links, cloud/S3 storage, and collaborative comments.
 
-- **[LiveKit (`livekit/livekit`)](https://github.com/livekit/livekit)** [![GitHub stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
+- **[LiveKit (`livekit/livekit`)](https://github.com/livekit/livekit)** [![GitHub_Stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
   High-performance open-source WebRTC SFU server written in Go powering real-time video conferencing, screen sharing, town-hall broadcasts, and multimodal voice/video AI agents.
 
-- **[MediaMTX (`bluenviron/mediamtx`)](https://github.com/bluenviron/mediamtx)** [![GitHub stars](https://img.shields.io/github/stars/bluenviron/mediamtx?style=social&color=white)](https://github.com/bluenviron/mediamtx/stargazers)  
+- **[MediaMTX (`bluenviron/mediamtx`)](https://github.com/bluenviron/mediamtx)** [![GitHub_Stars](https://img.shields.io/github/stars/bluenviron/mediamtx?style=social&color=white)](https://github.com/bluenviron/mediamtx/stargazers)  
   Zero-dependency, high-performance open-source media server and proxy written in Go converting RTSP, RTMP, SRT, WebRTC, and HLS video streams seamlessly in real time.
 
-- **[LivePortrait (`KwaiVGI/LivePortrait`)](https://github.com/KwaiVGI/LivePortrait)** [![GitHub stars](https://img.shields.io/github/stars/KwaiVGI/LivePortrait?style=social&color=white)](https://github.com/KwaiVGI/LivePortrait/stargazers)  
+- **[LivePortrait (`KwaiVGI/LivePortrait`)](https://github.com/KwaiVGI/LivePortrait)** [![GitHub_Stars](https://img.shields.io/github/stars/KwaiVGI/LivePortrait?style=social&color=white)](https://github.com/KwaiVGI/LivePortrait/stargazers)  
   Efficient open-source portrait animation model enabling teams to generate expressive avatar-narrated videos locally from a single portrait and driving video/audio.
 
-- **[Screenity (`alyssaxuu/screenity`)](https://github.com/alyssaxuu/screenity)** [![GitHub stars](https://img.shields.io/github/stars/alyssaxuu/screenity?style=social&color=white)](https://github.com/alyssaxuu/screenity/stargazers)  
+- **[Screenity (`alyssaxuu/screenity`)](https://github.com/alyssaxuu/screenity)** [![GitHub_Stars](https://img.shields.io/github/stars/alyssaxuu/screenity?style=social&color=white)](https://github.com/alyssaxuu/screenity/stargazers)  
   Feature-rich, privacy-first open-source screen and camera recorder Chrome extension with real-time drawing annotations, cursor highlighting, trimming, and local MP4/WebM/GIF export.
 
-- **[Shotcut (`mltframework/shotcut`)](https://github.com/mltframework/shotcut)** [![GitHub stars](https://img.shields.io/github/stars/mltframework/shotcut?style=social&color=white)](https://github.com/mltframework/shotcut/stargazers)  
+- **[Shotcut (`mltframework/shotcut`)](https://github.com/mltframework/shotcut)** [![GitHub_Stars](https://img.shields.io/github/stars/mltframework/shotcut?style=social&color=white)](https://github.com/mltframework/shotcut/stargazers)  
   Cross-platform open-source non-linear video editor (NLE) for polishing recorded demos, adding callouts, and exporting multi-format videos.
 
-- **[PeerTube (`Chocobozzz/PeerTube`)](https://github.com/Chocobozzz/PeerTube)** [![GitHub stars](https://img.shields.io/github/stars/Chocobozzz/PeerTube?style=social&color=white)](https://github.com/Chocobozzz/PeerTube/stargazers)  
+- **[PeerTube (`Chocobozzz/PeerTube`)](https://github.com/Chocobozzz/PeerTube)** [![GitHub_Stars](https://img.shields.io/github/stars/Chocobozzz/PeerTube?style=social&color=white)](https://github.com/Chocobozzz/PeerTube/stargazers)  
   Premier open-source, decentralized enterprise video hosting and streaming platform built on Node.js and ActivityPub featuring HLS transcoding, live streaming, playlists, and P2P bandwidth offloading.
 
-- **[SadTalker (`OpenTalker/SadTalker`)](https://github.com/OpenTalker/SadTalker)** [![GitHub stars](https://img.shields.io/github/stars/OpenTalker/SadTalker?style=social&color=white)](https://github.com/OpenTalker/SadTalker/stargazers)  
+- **[SadTalker (`OpenTalker/SadTalker`)](https://github.com/OpenTalker/SadTalker)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenTalker/SadTalker?style=social&color=white)](https://github.com/OpenTalker/SadTalker/stargazers)  
   Open-source 3D-aware talking-head video generation model turning a single portrait image and audio clip into a realistic narrated video.
 
-- **[Owncast (`owncast/owncast`)](https://github.com/owncast/owncast)** [![GitHub stars](https://img.shields.io/github/stars/owncast/owncast?style=social&color=white)](https://github.com/owncast/owncast/stargazers)  
+- **[Owncast (`owncast/owncast`)](https://github.com/owncast/owncast)** [![GitHub_Stars](https://img.shields.io/github/stars/owncast/owncast?style=social&color=white)](https://github.com/owncast/owncast/stargazers)  
   Self-hosted, single-binary open-source live video streaming and chat server written in Go—ideal for internal company all-hands broadcasts and town halls without third-party dependencies.
 
-- **[Kokoro (`hexgrad/kokoro`)](https://github.com/hexgrad/kokoro)** [![GitHub stars](https://img.shields.io/github/stars/hexgrad/kokoro?style=social&color=white)](https://github.com/hexgrad/kokoro/stargazers)  
+- **[Kokoro (`hexgrad/kokoro`)](https://github.com/hexgrad/kokoro)** [![GitHub_Stars](https://img.shields.io/github/stars/hexgrad/kokoro?style=social&color=white)](https://github.com/hexgrad/kokoro/stargazers)  
   High-naturalness open-source neural Text-to-Speech (TTS) model enabling automated multi-language voiceovers and dubbing for internal training and product walkthrough videos.
 
-- **[BigBlueButton (`bigbluebutton/bigbluebutton`)](https://github.com/bigbluebutton/bigbluebutton)** [![GitHub stars](https://img.shields.io/github/stars/bigbluebutton/bigbluebutton?style=social&color=white)](https://github.com/bigbluebutton/bigbluebutton/stargazers)  
+- **[BigBlueButton (`bigbluebutton/bigbluebutton`)](https://github.com/bigbluebutton/bigbluebutton)** [![GitHub_Stars](https://img.shields.io/github/stars/bigbluebutton/bigbluebutton?style=social&color=white)](https://github.com/bigbluebutton/bigbluebutton/stargazers)  
   Leading open-source virtual classroom and enterprise training platform uniting multi-user whiteboards, breakout rooms, polling, and synchronized playback recordings (Panopto alternative).
 
-- **[Kdenlive (`KDE/kdenlive`)](https://github.com/KDE/kdenlive)** [![GitHub stars](https://img.shields.io/github/stars/KDE/kdenlive?style=social&color=white)](https://github.com/KDE/kdenlive/stargazers)  
+- **[Kdenlive (`KDE/kdenlive`)](https://github.com/KDE/kdenlive)** [![GitHub_Stars](https://img.shields.io/github/stars/KDE/kdenlive?style=social&color=white)](https://github.com/KDE/kdenlive/stargazers)  
   Full-featured open-source non-linear video editor (NLE) with multi-track editing, keyframeable effects, and hardware-accelerated rendering.
 
-- **[MediaCMS (`mediacms-io/mediacms`)](https://github.com/mediacms-io/mediacms)** [![GitHub stars](https://img.shields.io/github/stars/mediacms-io/mediacms?style=social&color=white)](https://github.com/mediacms-io/mediacms/stargazers)  
+- **[MediaCMS (`mediacms-io/mediacms`)](https://github.com/mediacms-io/mediacms)** [![GitHub_Stars](https://img.shields.io/github/stars/mediacms-io/mediacms?style=social&color=white)](https://github.com/mediacms-io/mediacms/stargazers)  
   Modern, self-hosted open-source video and media CMS built on Django and React providing automated multi-resolution FFmpeg transcoding, permissions, categories, and clean internal video portals.
 
-- **[Ant Media Server (`ant-media/Ant-Media-Server`)](https://github.com/ant-media/Ant-Media-Server)** [![GitHub stars](https://img.shields.io/github/stars/ant-media/Ant-Media-Server?style=social&color=white)](https://github.com/ant-media/Ant-Media-Server/stargazers)  
+- **[Ant Media Server (`ant-media/Ant-Media-Server`)](https://github.com/ant-media/Ant-Media-Server)** [![GitHub_Stars](https://img.shields.io/github/stars/ant-media/Ant-Media-Server?style=social&color=white)](https://github.com/ant-media/Ant-Media-Server/stargazers)  
   Scalable, ultra-low-latency (~0.5s) WebRTC, RTMP, HLS, and CMAF live streaming engine for enterprise town halls, webinars, and interactive broadcasts.
 
-- **[Vidstack Player (`vidstack/player`)](https://github.com/vidstack/player)** [![GitHub stars](https://img.shields.io/github/stars/vidstack/player?style=social&color=white)](https://github.com/vidstack/player/stargazers)  
+- **[Vidstack Player (`vidstack/player`)](https://github.com/vidstack/player)** [![GitHub_Stars](https://img.shields.io/github/stars/vidstack/player?style=social&color=white)](https://github.com/vidstack/player/stargazers)  
   Modern, accessible open-source web video player built for React, Web Components, and HLS/DASH streaming with customizable themes and captions.
 
 ## 🤝 How to Contribute
@@ -166,3 +166,12 @@ Thank you for exploring **Awesome Enterprise Video Messaging**! If you found thi
 ## ⚖️ Disclaimer
 
 Pricing, free tier limits, and company valuations/revenues are based on publicly available information and third-party estimates as of December 2026 and are subject to change. Always verify directly with the vendor.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Video-Messaging&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Video-Messaging_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Video-Messaging_growth.svg">
+  </picture>
+</a>
